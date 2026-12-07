@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 154" width="100%" role="img" aria-label="Open to Work - Hire Me - Software Engineer, Laravel and MERN Stack Developer">
+  <defs>
+    <!-- Dark card background -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1314"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#120f1c"/>
+    </linearGradient>
+
+    <!-- Green to Cyan to Purple border gradient -->
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <!-- Right-side equalizer gradient -->
+    <linearGradient id="eqGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <!-- Soft ambient glow -->
+    <radialGradient id="dotHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .status-main {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      fill: #4ade80;
+      letter-spacing: 1.4px;
+    }
+    .status-sub {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #94a3b8;
+    }
+    .role {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      fill: #f8fafc;
+      letter-spacing: -0.3px;
+    }
+    .pill-text {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .email {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #94a3b8;
+    }
+    .pulse {
+      animation: pulse 2s ease-in-out infinite;
+    }
+    .eq1 { animation: eq 1.8s ease-in-out infinite; }
+    .eq2 { animation: eq 1.8s ease-in-out 0.3s infinite; }
+    .eq3 { animation: eq 1.8s ease-in-out 0.6s infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes eq {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+  </style>
+
+  <!-- Card Container -->
+  <rect x="1.5" y="1.5" width="857" height="151" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.6"/>
+
+  <!-- Status Dot & Header -->
+  <circle cx="42" cy="36" r="11" fill="url(#dotHalo)" class="pulse"/>
+  <circle cx="42" cy="36" r="5" fill="#4ade80" filter="url(#softGlow)" class="pulse"/>
+  <text x="60" y="40">
+    <tspan class="status-main">OPEN TO WORK &#183; HIRE ME</tspan>
+    <tspan class="status-sub">  &#183;  remote &#183; full-time or freelance</tspan>
+  </text>
+
+  <!-- Role Title -->
+  <text x="32" y="79" class="role">Software Engineer &#183; Laravel &amp; MERN Stack</text>
+
+  <!-- Skill Pills -->
+  <!-- Pill 1: Green (PHP · Laravel) -->
+  <rect x="32" y="99" width="124" height="30" rx="15" fill="#0d261a" stroke="#22c55e" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="94" y="118" text-anchor="middle" class="pill-text" fill="#86efac">PHP &#183; Laravel</text>
+
+  <!-- Pill 2: Blue/Cyan (React · Next.js) -->
+  <rect x="166" y="99" width="132" height="30" rx="15" fill="#0d1f33" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="232" y="118" text-anchor="middle" class="pill-text" fill="#7dd3fc">React &#183; Next.js</text>
+
+  <!-- Pill 3: Purple (NestJS · MERN) -->
+  <rect x="308" y="99" width="132" height="30" rx="15" fill="#1e1333" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="374" y="118" text-anchor="middle" class="pill-text" fill="#d8b4fe">NestJS &#183; MERN</text>
+
+  <!-- Pill 4: Amber (Problem Solving) -->
+  <rect x="450" y="99" width="138" height="30" rx="15" fill="#291c0d" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="519" y="118" text-anchor="middle" class="pill-text" fill="#fcd34d">Problem Solving</text>
+
+  <!-- Right Side Equalizer Icon + Email -->
+  <g fill="url(#eqGrad)" filter="url(#softGlow)">
+    <rect x="713" y="57" width="7" height="30" rx="3.5" class="eq1"/>
+    <rect x="727" y="42" width="7" height="45" rx="3.5" class="eq2"/>
+    <rect x="741" y="34" width="7" height="53" rx="3.5" class="eq3"/>
+    <rect x="755" y="45" width="7" height="42" rx="3.5" class="eq1"/>
+    <rect x="769" y="54" width="7" height="33" rx="3.5" class="eq2"/>
+    <rect x="783" y="64" width="7" height="23" rx="3.5" class="eq3"/>
+  </g>
+  <text x="752" y="117" text-anchor="middle" class="email">khanmahfuj.dev@gmail.com</text>
+</svg>

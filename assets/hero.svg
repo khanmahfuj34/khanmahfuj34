@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 225" width="100%" role="img" aria-label="Md Mahfuj Al Hossain Khan - Software Engineer, Laravel and MERN Stack Developer">
+  <defs>
+    <!-- Dark emerald-to-slate hero background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1f16"/>
+      <stop offset="45%" stop-color="#071312"/>
+      <stop offset="100%" stop-color="#081c22"/>
+    </linearGradient>
+
+    <!-- Subtle ambient glows -->
+    <radialGradient id="greenGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Waveform bar horizontal gradient -->
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.35"/>
+      <stop offset="22%" stop-color="#4ade80"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="78%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft glow filter for status dot -->
+    <filter id="dotGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      fill: #f8fafc;
+      letter-spacing: -0.6px;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #cbd5e1;
+      letter-spacing: 0.1px;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    .bar-a {
+      animation: wave 2.6s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .bar-b {
+      animation: wave 2.6s ease-in-out 0.6s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .bar-c {
+      animation: wave 2.6s ease-in-out 1.2s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes wave {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.45; }
+    }
+  </style>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="858" height="223" rx="14" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="858" height="223" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="858" height="223" rx="14" fill="url(#greenGlow)"/>
+  <rect x="1" y="1" width="858" height="223" rx="14" fill="url(#cyanGlow)"/>
+  <rect x="1" y="1" width="858" height="223" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.2"/>
+
+  <!-- Top-left status pill -->
+  <rect x="34" y="24" width="112" height="24" rx="12" fill="#0d281c" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="48" cy="36" r="3.5" fill="#4ade80" filter="url(#dotGlow)" class="pulse-dot"/>
+  <text x="59" y="40" class="mono" fill="#86efac">LIVE IN PROD</text>
+
+  <!-- Top-right stack flow -->
+  <text x="826" y="40" text-anchor="end" class="mono" fill="#64748b">PHP · LARAVEL &#8594; REACT &#8594; NEXT.JS &#8594; NESTJS</text>
+
+  <!-- Main Name & Subtitle -->
+  <text x="34" y="96" class="title">Md Mahfuj Al Hossain Khan</text>
+  <text x="34" y="124" class="subtitle">Software Engineer  &#183;  Laravel &amp; MERN Stack Developer</text>
+
+  <!-- Stylized Waveform Bars -->
+  <g fill="url(#waveGrad)">
+    <rect x="36"  y="175" width="4" height="10" rx="2" class="bar-a"/>
+    <rect x="48"  y="173" width="4" height="14" rx="2" class="bar-b"/>
+    <rect x="60"  y="174" width="4" height="12" rx="2" class="bar-c"/>
+    <rect x="72"  y="171" width="4" height="18" rx="2" class="bar-a"/>
+    <rect x="84"  y="169" width="4" height="22" rx="2" class="bar-b"/>
+    <rect x="96"  y="172" width="4" height="16" rx="2" class="bar-c"/>
+    <rect x="108" y="168" width="4" height="24" rx="2" class="bar-a"/>
+    <rect x="120" y="165" width="4" height="30" rx="2" class="bar-b"/>
+    <rect x="132" y="162" width="4" height="36" rx="2" class="bar-c"/>
+    <rect x="144" y="166" width="4" height="28" rx="2" class="bar-a"/>
+    <rect x="156" y="161" width="4" height="38" rx="2" class="bar-b"/>
+    <rect x="168" y="156" width="4" height="48" rx="2" class="bar-c"/>
+    <rect x="180" y="159" width="4" height="42" rx="2" class="bar-a"/>
+    <rect x="192" y="154" width="4" height="52" rx="2" class="bar-b"/>
+    <rect x="204" y="158" width="4" height="44" rx="2" class="bar-c"/>
+    <rect x="216" y="163" width="4" height="34" rx="2" class="bar-a"/>
+    <rect x="228" y="166" width="4" height="28" rx="2" class="bar-b"/>
+    <rect x="240" y="161" width="4" height="38" rx="2" class="bar-c"/>
+    <rect x="252" y="165" width="4" height="30" rx="2" class="bar-a"/>
+    <rect x="264" y="169" width="4" height="22" rx="2" class="bar-b"/>
+    <rect x="276" y="164" width="4" height="32" rx="2" class="bar-c"/>
+    <rect x="288" y="158" width="4" height="44" rx="2" class="bar-a"/>
+    <rect x="300" y="152" width="4" height="56" rx="2" class="bar-b"/>
+    <rect x="312" y="148" width="4" height="64" rx="2" class="bar-c"/>
+    <rect x="324" y="153" width="4" height="54" rx="2" class="bar-a"/>
+    <rect x="336" y="157" width="4" height="46" rx="2" class="bar-b"/>
+    <rect x="348" y="162" width="4" height="36" rx="2" class="bar-c"/>
+    <rect x="360" y="167" width="4" height="26" rx="2" class="bar-a"/>
+    <rect x="372" y="170" width="4" height="20" rx="2" class="bar-b"/>
+    <rect x="384" y="166" width="4" height="28" rx="2" class="bar-c"/>
+    <rect x="396" y="160" width="4" height="40" rx="2" class="bar-a"/>
+    <rect x="408" y="155" width="4" height="50" rx="2" class="bar-b"/>
+    <rect x="420" y="150" width="4" height="60" rx="2" class="bar-c"/>
+    <rect x="432" y="146" width="4" height="68" rx="2" class="bar-a"/>
+    <rect x="444" y="151" width="4" height="58" rx="2" class="bar-b"/>
+    <rect x="456" y="156" width="4" height="48" rx="2" class="bar-c"/>
+    <rect x="468" y="162" width="4" height="36" rx="2" class="bar-a"/>
+    <rect x="480" y="166" width="4" height="28" rx="2" class="bar-b"/>
+    <rect x="492" y="169" width="4" height="22" rx="2" class="bar-c"/>
+    <rect x="504" y="165" width="4" height="30" rx="2" class="bar-a"/>
+    <rect x="516" y="160" width="4" height="40" rx="2" class="bar-b"/>
+    <rect x="528" y="164" width="4" height="32" rx="2" class="bar-c"/>
+    <rect x="540" y="168" width="4" height="24" rx="2" class="bar-a"/>
+    <rect x="552" y="171" width="4" height="18" rx="2" class="bar-b"/>
+    <rect x="564" y="167" width="4" height="26" rx="2" class="bar-c"/>
+    <rect x="576" y="163" width="4" height="34" rx="2" class="bar-a"/>
+    <rect x="588" y="158" width="4" height="44" rx="2" class="bar-b"/>
+    <rect x="600" y="154" width="4" height="52" rx="2" class="bar-c"/>
+    <rect x="612" y="157" width="4" height="46" rx="2" class="bar-a"/>
+    <rect x="624" y="161" width="4" height="38" rx="2" class="bar-b"/>
+    <rect x="636" y="166" width="4" height="28" rx="2" class="bar-c"/>
+    <rect x="648" y="169" width="4" height="22" rx="2" class="bar-a"/>
+    <rect x="660" y="164" width="4" height="32" rx="2" class="bar-b"/>
+    <rect x="672" y="159" width="4" height="42" rx="2" class="bar-c"/>
+    <rect x="684" y="154" width="4" height="52" rx="2" class="bar-a"/>
+    <rect x="696" y="151" width="4" height="58" rx="2" class="bar-b"/>
+    <rect x="708" y="156" width="4" height="48" rx="2" class="bar-c"/>
+    <rect x="720" y="161" width="4" height="38" rx="2" class="bar-a"/>
+    <rect x="732" y="165" width="4" height="30" rx="2" class="bar-b"/>
+    <rect x="744" y="168" width="4" height="24" rx="2" class="bar-c"/>
+    <rect x="756" y="171" width="4" height="18" rx="2" class="bar-a"/>
+    <rect x="768" y="173" width="4" height="14" rx="2" class="bar-b"/>
+    <rect x="780" y="174" width="4" height="12" rx="2" class="bar-c"/>
+    <rect x="792" y="175" width="4" height="10" rx="2" class="bar-a"/>
+    <rect x="804" y="176" width="4" height="8"  rx="2" class="bar-b"/>
+    <rect x="816" y="177" width="4" height="6"  rx="2" class="bar-c"/>
+  </g>
+</svg>

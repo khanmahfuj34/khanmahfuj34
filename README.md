@@ -1,29 +1,27 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=khanmahfuj34.khanmahfuj34" />
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=28&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Hey+There!+%F0%9F%91%8B;I'm+Md+Mahfuj+Al+Hossain+Khan;Frontend+Developer+%F0%9F%92%BB;React+%7C+Next.js+%7C+TypeScript;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</h1>
-
-<h5 align="center">
-  <a href="https://www.linkedin.com/in/md-mahfuj-al-hossain-khan-377835349">
-    <img width="22" valign="middle" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png"> <code>LinkedIn</code>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/mkmahfujkhan">
-    <img width="22" valign="middle" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg"> <code>Twitter / X</code>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:mkmahfujkhanms@gmail.com">
-    <img width="22" valign="middle" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png"> <code>Gmail</code>
-  </a>
-</h5>
-
-<br/>
+<!-- Hero Banner & Status Cards -->
+<p align="center">
+  <img src="./assets/hero.svg" alt="Md Mahfuj Al Hossain Khan - Software Engineer, Laravel and MERN Stack Developer" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=header&text=Welcome+to+my+Profile!&fontSize=30&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
+  <a href="mailto:khanmahfuj.dev@gmail.com">
+    <img src="./assets/open-to-work.svg" alt="Open to Work - Hire Me - Software Engineer" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:khanmahfuj.dev@gmail.com">
+    <img src="https://img.shields.io/badge/HIRE_ME-22C55E?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" />
+  </a>
+  <a href="https://www.linkedin.com/in/md-mahfuj-al-hossain-khan-377835349">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/mkmahfujkhan">
+    <img src="https://img.shields.io/badge/TWITTER_/_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" />
+  </a>
+  <a href="https://github.com/khanmahfuj34">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
